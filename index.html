@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Meu Portfólio</h1>
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#formacao">Formação</a>
+    <a href="#portfolio">Portfólio</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section id="sobre">
+  <h2>Sobre Mim</h2>
+  <p>Olá! Meu nome é Gabriella Luiza Galvan. Sou estudante de Análise e Desenvolvimento de Sistemas e apaixonada por tecnologia.</p>
+</section>
+
+<section id="formacao">
+  <h2>Formação</h2>
+  <div class="card">
+    <p>Curso: Análise e Desenvolvimento de Sistemas</p>
+    <p>Instituição: UNINTER</p>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>Portfólio</h2>
+  <div class="card">
+    <p>Meu site: Site pessoal feito no primeiro contato com o desenvolvimento web</p>
+    <p>Ainda em desenvolvimento em outros projetos...</p>
+  </div>
+</section>
+
+<section id="contato">
+  <h2>Contato</h2>
+  <form onsubmit="enviarFormulario(event)">
+    <input type="text" placeholder="Seu nome" required>
+    <input type="email" placeholder="Seu email" required>
+    <textarea placeholder="Sua mensagem" required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
